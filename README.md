@@ -2,7 +2,7 @@
 
 I'm a Medical Biotechnology undergraduate at Badr University in Cairo (B.Sc. expected 2028), working toward a PhD in computational structural proteomics. I want to explain how a protein's sequence and structure give it its function, and what mutations change.
 
-<p><img width="7932" height="3172" alt="Afraim: Computational Proteomics and Protein Design. From data to structure, to function." src="https://github.com/user-attachments/assets/b0337d27-5f3c-4585-a7cc-c04e0d7451d1" /></p>
+<img width="2400" height="600" alt="GitHub banner final" src="https://github.com/user-attachments/assets/25e7c5c9-69cc-4b7b-9683-5721cbe2c58d" />
 
 **Start with these**
 
