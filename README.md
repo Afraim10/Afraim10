@@ -1,4 +1,4 @@
-# Afraim Mario Boshra
+# Afraim Boshra
 
 I'm a Medical Biotechnology undergraduate at Badr University in Cairo (B.Sc. expected 2028), working toward a PhD in computational structural proteomics. I want to explain how a protein's sequence and structure give it its function, and what mutations change.
 
